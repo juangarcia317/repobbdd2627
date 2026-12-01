@@ -29,8 +29,14 @@ Por ejemplo:
 ### Estructura de carpetas:
 
 * **repobbdd2627** [repobbdd2627 main]
-    * 📁 **src/main/java**        
-    * 📁 **src/main/resources**
+    * 📁 **UT1-RA1.Intro-SGBD**        
+    * 📁 **UT2-RA6.DiseñoBBDD**
+    * 📁 **UT3-RA2-CrearBBDD**        
+    * 📁 **UT4-RA3.Consultas**
+    * 📁 **UT5-RA4.TratDatos**        
+    * 📁 **UT6-RA5.PLSQL-Oracle**
+	* 📁 **UT7-RA7.NoRelacionales-MongoDB**
+
 ---
 
 ## 4. Comandos git
