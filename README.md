@@ -9,7 +9,7 @@ Se proporciona un repositorio plantilla con la estructura de carpetas
 3. Ponle de nombre: `repobbdd2627`. 
 4. Márcalo como **privado (Private)**. ⚠️ ***muy importante***
 5. Pulsa **Create repository**. 
-6. Comparte con el profesor en la URL: [Enlace de entrega](https://educa2madrid-my.sharepoint.com/:x:/g/personal/juan_garcia317_educa_madrid_org/IQCd9rqaiZ6VTKbbjpd62LBdAXYzAc0t1Ph0oalQfQeoPyU?e=5Wzkxr)
+6. Comparte con el profesor en la URL: [Enlace de entrega](https://forms.cloud.microsoft/e/0cp4fbbJwG)
 
 ---
 
